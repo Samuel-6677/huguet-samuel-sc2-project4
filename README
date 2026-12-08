@@ -1,0 +1,8 @@
+Compilation instructions (Simple Epidemic Simulator - Project 4)
+--------------------------------------------------------------
+1. Open a terminal (such as MSYS2 UCRT64) inside this src/ directory.
+2. Compile the program using make:
+       make
+   This builds the executable in ../run/epidemia.exe.
+3. To clean temporary build files or the compiled executable, run:
+       make clean
